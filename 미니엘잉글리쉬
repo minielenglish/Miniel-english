@@ -1,0 +1,26 @@
+index.html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>OO 공부방</title>
+</head>
+<body>
+    <h1>OO 공부방 학습 안내</h1>
+
+    <p>학부모님 안녕하세요 😊</p>
+
+    <h2>📌 이번 주 공지</h2>
+    <ul>
+        <li>영어 파닉스 단모음 i 학습</li>
+        <li>리딩북 2권 진도</li>
+    </ul>
+
+    <h2>📚 학습 자료</h2>
+    <p>
+        <a href="#">파닉스 연습 자료 다운로드</a>
+    </p>
+
+    <p>문의사항은 언제든지 연락 주세요.</p>
+</body>
+</html>
